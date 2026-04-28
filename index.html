@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AIを使ってみた体験レポート｜ゆか</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', sans-serif;
+      background: linear-gradient(135deg, #fff0f6 0%, #f0f4ff 100%);
+      min-height: 100vh;
+      padding: 24px 16px 48px;
+      color: #333;
+    }
+
+    .container {
+      max-width: 640px;
+      margin: 0 auto;
+    }
+
+    /* ヘッダー */
+    .header {
+      text-align: center;
+      padding: 40px 24px 32px;
+      background: white;
+      border-radius: 24px;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+    }
+
+    .badge {
+      display: inline-block;
+      background: linear-gradient(90deg, #ff6eb4, #a78bfa);
+      color: white;
+      font-size: 12px;
+      font-weight: bold;
+      padding: 4px 14px;
+      border-radius: 20px;
+      letter-spacing: 0.05em;
+      margin-bottom: 16px;
+    }
+
+    .header h1 {
+      font-size: 26px;
+      font-weight: bold;
+      line-height: 1.4;
+      color: #222;
+      margin-bottom: 8px;
+    }
+
+    .header .name {
+      font-size: 15px;
+      color: #888;
+    }
+
+    .header .date {
+      font-size: 13px;
+      color: #bbb;
+      margin-top: 4px;
+    }
+
+    /* カード共通 */
+    .card {
+      background: white;
+      border-radius: 20px;
+      padding: 24px;
+      margin-bottom: 16px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+    }
+
+    .card-label {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      font-weight: bold;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .card-label .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .card-body {
+      font-size: 16px;
+      line-height: 1.7;
+      color: #333;
+    }
+
+    /* 各カードの色 */
+    .card-01 .card-label { color: #f472b6; }
+    .card-01 .dot        { background: #f472b6; }
+
+    .card-02 .card-label { color: #a78bfa; }
+    .card-02 .dot        { background: #a78bfa; }
+
+    .card-03 .card-label { color: #34d399; }
+    .card-03 .dot        { background: #34d399; }
+
+    .card-04 .card-label { color: #60a5fa; }
+    .card-04 .dot        { background: #60a5fa; }
+
+    /* ひとこと感想 */
+    .quote-card {
+      background: linear-gradient(135deg, #ff6eb4, #a78bfa);
+      border-radius: 20px;
+      padding: 28px 24px;
+      margin-bottom: 16px;
+      box-shadow: 0 4px 20px rgba(167,139,250,0.3);
+      text-align: center;
+    }
+
+    .quote-card .quote-label {
+      color: rgba(255,255,255,0.8);
+      font-size: 12px;
+      font-weight: bold;
+      letter-spacing: 0.08em;
+      margin-bottom: 12px;
+    }
+
+    .quote-card .quote-text {
+      color: white;
+      font-size: 20px;
+      font-weight: bold;
+      line-height: 1.5;
+    }
+
+    /* フッター */
+    .footer {
+      text-align: center;
+      font-size: 12px;
+      color: #bbb;
+      margin-top: 8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <div class="header">
+      <div class="badge">✨ 体験レポート</div>
+      <h1>AIと一緒に、未来を動かす！</h1>
+      <p class="name">by ゆか</p>
+      <p class="date">2026年4月28日</p>
+    </div>
+
+    <div class="card card-01">
+      <div class="card-label">
+        <span class="dot"></span>
+        今日やってみたこと
+      </div>
+      <div class="card-body">
+        Claude Codeでスプレッドシートに書き込んだ
+      </div>
+    </div>
+
+    <div class="card card-02">
+      <div class="card-label">
+        <span class="dot"></span>
+        一番驚いたこと・気づいたこと
+      </div>
+      <div class="card-body">
+        何が起こってるかわからなかった
+      </div>
+    </div>
+
+    <div class="card card-03">
+      <div class="card-label">
+        <span class="dot"></span>
+        これから使ってみたいこと
+      </div>
+      <div class="card-body">
+        LPを作成したい
+      </div>
+    </div>
+
+    <div class="quote-card">
+      <div class="quote-label">💬 ひとこと感想</div>
+      <div class="quote-text">AI使っていこうと思いました</div>
+    </div>
+
+    <div class="card card-04">
+      <div class="card-label">
+        <span class="dot"></span>
+        使用ツール
+      </div>
+      <div class="card-body">
+        Claude Code × Google スプレッドシート
+      </div>
+    </div>
+
+    <p class="footer">Made with Claude Code ⚡</p>
+
+  </div>
+</body>
+</html>
